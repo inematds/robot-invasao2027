@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="guia-formato" content="2.1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robô no Trabalho — one already does up to half: what about your task in 2027?</title>
+<meta name="description" content="A robot already does up to half as much as a person in tasks like stacking boxes, its maker says. See where robots are, what is planned for 2027, and three questions to check your task.">
+<meta property="og:title" content="A robot already does up to half as much as a person stacking boxes. What about your task?">
+<meta property="og:description" content="Where they already work, what's coming in 2027, and what to ask. Free at inema.club.">
+<meta property="og:image" content="https://inematds.github.io/robot-invasao2027/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/robot-invasao2027/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/robot-invasao2027/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/robot-invasao2027/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  /* mapa "O que gasta IA" (#custos, D40): no celular cada etapa vira um bloco, para a variável aparecer sem arrastar */
+  #custos .tres-c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}
+  #custos code{overflow-wrap:anywhere}#custos table{width:100%;border-collapse:collapse}
+  @media(max-width:820px){#custos .tres-c{grid-template-columns:1fr}}
+  @media(max-width:540px){#custos table{min-width:0;display:block}#custos tbody,#custos thead{display:block}#custos tr:first-child{display:none}
+    #custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos td{display:block;padding:1px 0;border:0}#custos td:first-child{font-family:Sora;font-weight:800}}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+
+/* ===== formato 2.1: soma ao CSS do modelo v2.0. A quantidade de partes é a do projeto ===== */
+:root{--okbg:#10231f}
+body.light{--okbg:#e3f5f0}
+.pular{position:absolute;left:-999px}.pular:focus{left:12px;top:12px;z-index:20;background:var(--fill);color:var(--tinta);padding:10px 16px;border-radius:10px}
+.h2b{margin-top:44px}
+[hidden]:not([hidden=until-found]){display:none!important}
+h4,h5{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.2;letter-spacing:-.01em}
+
+/* mapa: 4 portas */
+.mapa{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:30px}
+.mp{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:var(--txt);text-decoration:none;padding-bottom:18px;transition:border-color .2s}
+.mp:hover{border-color:var(--amb)}
+.mp img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-bottom:6px}
+.mp>span,.mp>b{margin:0 16px}
+.mp-n{font:600 .9rem Sora,sans-serif;color:var(--amb-t)}
+.mp b{font:800 1.1rem/1.25 Sora,sans-serif;letter-spacing:-.01em}
+.mp-d{color:var(--mut);font-size:.95rem;line-height:1.5}
+
+/* trilha presa no topo enquanto se lê os níveis */
+.trilha{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(88px,1fr);overflow-x:auto;scrollbar-width:none;gap:8px;position:sticky;top:0;z-index:6;background:var(--bg);padding:14px 0 10px;margin:30px 0 34px}
+.trilha a{border-top:4px solid var(--line);padding:9px 0;min-height:44px;color:var(--mut);text-decoration:none;font:600 .95rem/1.3 Sora,sans-serif}
+.trilha a.visto{border-color:var(--dash)}
+.trilha a[aria-current]{border-color:var(--fill);color:var(--txt);font-weight:800}
+.trilha a:hover{color:var(--txt)}
+
+.parte{scroll-margin-top:84px}
+.parte+.parte{margin-top:72px}
+.js .parte+.parte{margin-top:0}
+.p-tit{font-size:clamp(1.7rem,4vw,2.6rem);font-weight:800;text-wrap:balance;max-width:18em}
+.p-tit:focus{outline:none}
+.resposta{font-size:clamp(1.15rem,1.9vw,1.35rem);line-height:1.5;max-width:36em;margin:16px 0 34px}
+.resposta b{color:var(--amb-t)}
+body.light .resposta b{background:linear-gradient(transparent 62%,#FACC15 62%)}
+.parte h4{font-size:clamp(1.15rem,2.1vw,1.4rem);font-weight:800}
+
+/* o desenho em que a pessoa mexe */
+.lab{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,28px)}
+.lab h4{margin-bottom:18px}
+.op-t{font:600 .95rem Sora,sans-serif;margin-bottom:8px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.ops button,.chave{font:600 1rem/1.3 Inter,sans-serif;color:var(--txt);background:var(--card);border:1px solid var(--dash);border-radius:10px;padding:10px 15px;min-height:46px;cursor:pointer;text-align:left}
+.ops button:hover,.chave:hover{border-color:var(--amb)}
+.ops button[aria-pressed=true]{border-color:var(--amb);box-shadow:inset 0 0 0 1px var(--amb)}
+body.light .ops button[aria-pressed=true]{background:var(--dica)}
+.chave{display:inline-flex;align-items:center;gap:12px;margin-top:14px}
+.chave i{flex:none;width:46px;height:26px;border-radius:99px;background:var(--dash);position:relative;transition:background .2s}
+.chave i::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.chave[aria-pressed=true] i{background:var(--ok)}
+.chave[aria-pressed=true] i::after{transform:translateX(20px)}
+[data-conta][aria-pressed=true] i{background:var(--bad)}
+.chaves{display:flex;flex-wrap:wrap;gap:8px}.chaves .chave{margin:0}
+.cx,.lugar{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0;transition:border-color .25s,background .25s}
+.cx h5,.lugar h5{font-size:1rem;margin-bottom:10px}
+.cx small{display:block;color:var(--mut);font-size:.95rem;line-height:1.5;margin-top:8px}
+.moral{margin-top:18px;font-weight:600;font-size:1.08rem;min-height:3.2em;max-width:40em}
+.mini{color:var(--mut);font-size:.93rem;margin-top:16px}
+
+.dois{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.lugar ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.lugar li{border:1px solid var(--line);border-radius:10px;padding:10px 13px;transition:opacity .25s}
+.lugar.com li{border-color:var(--ok);background:var(--okbg)}
+.fechada .emp{border-color:var(--bad);background:var(--badbg)}
+.fechada .emp li{text-decoration:line-through;color:var(--mut);border-style:dashed}
+.fechada .emp h5::after{content:" · " attr(data-fechada);color:var(--bad)}
+
+.cena{display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);margin-top:20px}
+.arq{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;border:1px solid var(--line);border-radius:10px;padding:10px 13px;font:500 .95rem/1.4 "JetBrains Mono",monospace;color:var(--mut)}
+.arq+.arq{margin-top:8px}
+.arq span{font:600 .93rem/1.4 Inter,sans-serif}
+.arq.lido{border-color:var(--ok);background:var(--okbg);color:var(--txt)}.arq.lido span{color:var(--ok)}
+.arq.sumiu{border-style:dashed}
+.fio{display:grid;place-items:center}
+.fio i{display:block;width:100%;height:4px;background:var(--ok)}
+.corta .fio i{background:repeating-linear-gradient(90deg,var(--bad) 0 8px,transparent 8px 16px)}
+.fala{border:1px solid var(--ok);background:var(--okbg);border-radius:12px;padding:13px 15px}
+.corta .fala{border-color:var(--bad);background:var(--badbg)}
+
+.rota{display:grid;grid-template-columns:minmax(0,.7fr) 64px minmax(0,1.15fr) minmax(0,1.15fr);margin-top:20px}
+.rota .roda{border-color:var(--ok);background:var(--okbg)}
+.rota .criou{margin-left:14px;border-style:dashed}
+.rota .criou.igual{border-style:solid;border-color:var(--ok);background:var(--okbg)}
+.gr{font:800 1.2rem/1.25 Sora,sans-serif}
+.fichinha{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:22px 0 0}
+.fichinha dt{font:600 .95rem Sora,sans-serif;color:var(--mut)}
+.fichinha dd{margin:4px 0 0;font-weight:500}
+
+.fila{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.fila li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:4px;align-content:start;min-height:92px}
+.fila b{font:800 1rem Sora,sans-serif}
+.fila .sim{border-color:var(--ok);background:var(--okbg)}
+.fila .nao{border-color:var(--bad);background:var(--badbg)}
+.fila .pula{border-style:dashed;color:var(--mut)}
+
+/* faça */
+.faca-t{margin:48px 0 16px}
+.faz{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.faz li{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faz li>div{padding:16px 18px;min-width:0}
+.faz li>div+div{border-left:1px solid var(--line)}
+.faz h5{font-size:.95rem;font-weight:600;color:var(--mut);margin-bottom:6px;letter-spacing:0}
+.faz li>div:first-child h5{color:var(--amb-t)}
+main code{font-size:.88em;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:.1em .4em;overflow-wrap:anywhere;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+.quiz{margin-top:48px}
+.quiz>p{margin:10px 0 14px;max-width:42em}
+.quiz .dito{margin:12px 0 0;min-height:1.6em;font-weight:600}
+.quiz [data-r=certo]{border-color:var(--ok);background:var(--okbg)}
+.quiz [data-r=errado]{border-color:var(--bad);background:var(--badbg)}
+
+.fundo{margin-top:40px}
+.fundo h4{margin-bottom:12px}
+.fundo details,.dobras details{border-top:1px solid var(--line)}
+.fundo details:last-child{border-bottom:1px solid var(--line)}
+.dobras{margin-top:34px}
+.fundo summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 2px;min-height:48px;font:600 1.02rem/1.35 Sora,sans-serif}
+.fundo summary::-webkit-details-marker{display:none}
+.fundo summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+.fundo details[open] summary::after{content:"\2212"}
+.fundo details>p{padding:0 2px 18px;max-width:44em}
+.fundo .tabela-wrap,.lado .tabela-wrap{margin:4px 0 16px}
+.fundo .tabela{min-width:0}
+.dobras details>p,.dobras details>.duas{margin:0 0 20px;padding:0 2px;color:var(--txt);max-width:none}
+.dobras details[id]{scroll-margin-top:20px}
+.guarde{margin-top:26px;border:2px solid var(--fill);border-radius:14px;padding:18px 22px;font:600 clamp(1.1rem,2vw,1.3rem)/1.4 Sora,sans-serif}
+.guarde span{display:block;font-size:.95rem;color:var(--amb-t);margin-bottom:4px}
+.passa{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.lado{margin-top:76px}.lado h3{font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800;margin-bottom:16px}
+.questao{margin-top:0;padding-top:24px;border-top:1px solid var(--line)}
+.questao .q-tit{font-size:1.25rem;margin-bottom:14px}
+
+@media(max-width:900px){
+  .mapa{grid-template-columns:1fr 1fr}
+  .faz li{grid-template-columns:1fr}
+  .faz li>div+div{border-left:0;border-top:1px solid var(--line)}
+  .faz li>div{padding:13px 18px}
+}
+@media(max-width:680px){
+  .mapa{grid-template-columns:1fr;gap:12px}
+  .mp{display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:auto auto 1fr;gap:4px 14px;padding:0}
+  .mp img{grid-row:1/4;height:100%;aspect-ratio:auto;margin:0}
+  .mp>span,.mp>b{margin:0 14px 0 0}.mp-n{padding-top:14px}.mp-d{padding-bottom:14px}
+  .cena,.rota{grid-template-columns:1fr}
+  .fio{height:30px}.fio i{width:4px;height:100%}
+  .corta .fio i{background:repeating-linear-gradient(0deg,var(--bad) 0 8px,transparent 8px 16px)}
+  .rota .criou{margin:10px 0 0}
+  .dois{grid-template-columns:1fr}
+  .fichinha{grid-template-columns:1fr;gap:12px}
+  .fila{grid-template-columns:1fr;gap:8px}.fila li{grid-template-columns:84px minmax(0,1fr);min-height:0}
+  .trilha a{font-size:.875rem}
+  .ops button{flex:1 1 auto}
+  .passa .btn{flex:1 1 100%}
+}
+@media(max-width:400px){.trilha{gap:5px}.trilha a{font-size:.8125rem;letter-spacing:-.02em}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.parte[hidden]{display:block!important}.trilha,.passa{display:none}}
+.antes{margin:0 0 16px;max-width:46em;color:var(--mut)}.antes b{color:var(--txt)}
+@media(max-width:640px){.tabela.empilha{min-width:0;display:block}.empilha thead{display:none}.empilha tbody,.empilha tr,.empilha th,.empilha td{display:block}
+.empilha tr{padding:14px 16px;border-top:1px solid var(--line)}.empilha tr:first-child{border-top:0}.tabela.empilha th{border:0;padding:0 0 6px;font:800 1.1rem Sora,sans-serif}.tabela.empilha td{border:0;padding:3px 0}
+.empilha td::before{content:attr(data-c) ": ";color:var(--mut)}.lado .tabela-wrap::before{display:none}.lado .tabela-wrap{background:none}}
+.bloco.questao,.bloco.questao:first-of-type{padding:24px;border:1px solid var(--line)}
+#comecar>.antes{margin:18px 0 0;max-width:40em}
+@media(max-width:480px){.bloco.questao,.bloco.questao:first-of-type{padding:18px}}
+
+/* ===== v2.1 (25/12/2026): cor de sempre: preto e amarelo; quem traz cor são as imagens ===== */
+body{--cor:var(--amb-t);--corf:var(--fill)}
+.mp-n{color:var(--cor)}.mp:hover{border-color:var(--corf)}
+.trilha a.cor1,.trilha a.cor2,.trilha a.cor3,.trilha a.cor4{border-top-width:5px}
+.trilha a[aria-current]{border-color:var(--corf);color:var(--cor)}
+.p-topo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,48px);align-items:center;margin-bottom:34px}
+.p-topo figure{margin:0}.p-topo img{display:block;width:100%;height:auto;border-radius:16px}
+.p-topo .resposta{margin-bottom:0}
+.parte .resposta b{color:var(--cor)}body.light .parte .resposta b{background:none}
+.lab .ops button[aria-pressed=true]{border-color:var(--corf);box-shadow:inset 0 0 0 1px var(--corf)}
+.faca-cab{margin:64px 0 18px;padding-top:44px;border-top:1px solid var(--line)}
+.faca-cab .kicker{color:var(--cor);border-color:var(--corf)}
+.faca-cab .faca-t{margin:0;font-size:clamp(1.5rem,3.2vw,2.1rem);text-wrap:balance}
+.faz li>div:first-child h5{color:var(--cor)}
+.parte .guarde{border-color:var(--corf)}.parte .guarde span{color:var(--cor)}
+.lado tr[class^=cor] th{color:var(--cor)}
+#passos .passos{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
+#passos .passo{display:flex;flex-direction:column}#passos .passo .porque{margin-bottom:16px}
+#passos .passo .ir{margin-top:auto;align-self:flex-start;font:600 1rem Sora,sans-serif;color:var(--cor);text-underline-offset:4px;min-height:44px;display:flex;align-items:center}
+.onde{margin-top:24px}
+@media(max-width:900px){.p-topo{grid-template-columns:1fr}#passos .passos{grid-template-columns:1fr}}
+@media(max-width:680px){.faca-cab{margin-top:44px;padding-top:32px}}
+
+.q-foto{display:block;width:calc(100% + 48px);max-width:none;height:auto;aspect-ratio:16/8;object-fit:cover;margin:-24px -24px 22px;border-radius:13px 13px 0 0}
+.kit-foto{margin:0 0 34px}.kit-foto img{display:block;width:100%;height:auto;aspect-ratio:16/7;object-fit:cover;border-radius:16px}
+@media(max-width:480px){.q-foto{width:calc(100% + 36px);margin:-18px -18px 18px}}
+
+.faca-cab{scroll-margin-top:64px}
+@media(max-width:900px){.topo .menu{display:flex;order:9;flex:1 0 100%;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding:2px 0 10px;scrollbar-width:none}
+.topo .menu a{white-space:nowrap;border:1px solid var(--line);border-radius:99px;padding:9px 14px;color:var(--txt)}}
+@media(max-width:540px){#custos td[data-c]::before{content:attr(data-c) ": ";color:var(--mut)}#custos td{color:var(--txt)}}
+
+.sub+.parte .p-topo{margin-top:34px}
+/* desenho pronto: .ops[data-grupo] com botões data-ver, e um [data-caso] para cada combinação */
+.lab [data-grupo]+[data-grupo]{margin-top:10px}.lab [data-caso]{margin-top:18px}.lab [data-caso] p{margin:8px 0 0;max-width:42em}
+
+.questao .q-img{max-width:620px;margin:18px 0}
+#importantes h2{margin-bottom:28px}
+#robos{scroll-margin-top:16px}img[src*="banner"],img[src*="hero"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="parte-"],img[src*="questao-"]{aspect-ratio:3/2}#jeitos .lado{position:relative;z-index:7;background:var(--bg);padding-top:20px;margin-top:56px}#passos .passos{grid-template-columns:1fr}#robos .sub{margin-bottom:16px}
+.lab .mini{margin-top:14px}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Skip to content</a>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🦾 Robô no Trabalho</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Sections"><a href="#jeitos">4 questions</a><a href="#robos">The 10 robots</a><a href="#passos">How to do it</a><a href="#quanto-custa">How much it costs</a><a href="#fontes">Sources</a></nav>
+  <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">Robô no Trabalho</span> <span class="esp">Is 2027 the invasion year?</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Robots now do up to half.</span> <span class="l">The 2027 goal is 80%.</span> <span class="l"><em>What about your task?</em></span></span>
+</h1>
+<p class="lead">Up to half of what a person does, and only in tasks like stacking boxes and checking quality. That's according to the maker of the Walker S2 robot. See where human-shaped robots already are, how much help they still need, and what's planned for 2027. Then check your own task with three questions.</p>
+</div>
+<figure class="f2"><img alt="Robô no Trabalho banner: robots already do up to half as much in some tasks" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copy the prompt and start</a>
+<a class="btn ghost" href="#robos">See the ten robots</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free and just for reading: there's nothing to install.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Each number says who claims it: the maker or an outside source.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sources checked on December 28, 2026, with links.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="White humanoid robot fits a small part into a metal box on a workbench" height="733" src="../assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main id="conteudo">
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">What this guide is for</p>
+<p class="frase"><strong>You saw a video of a robot carrying a box and thought about your job.</strong> This free guide shows what is already fact and what is still a promise:</p>
+<ul class="tres-j">
+<li>where the more than 38,000 robots delivered from January through September 2026 went;</li>
+<li>how much they get done compared with a person, and how often they ask for help;</li>
+<li>what is planned for 2027, and three questions to see if your task is one of them.</li>
+</ul>
+<p class="mut">At the end, a table brings together ten robots that made the news: in the factory, at home, on stage, and even in a temple. INEMA has not tested any of them. Here you read what was published, with the source right next to it.</p>
+<h2 style="margin-top:44px">What is a humanoid robot</h2>
+<p class="sub">It is a robot with a body like a person's: a torso, arms, and almost always legs. The idea is for it to work in places made for people, without changing the door, the stairs, or the shelf.</p>
+<p class="analogia"><b>Like in everyday life:</b> a washing machine does just one thing, in its own corner. A humanoid wants to be the helper that walks all around the house.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Where to start</p>
+<h2>Pick the sentence that sounds like you</h2>
+<p class="sub">Four questions on the same topic. You can start with any of them.</p>
+<div class="mapa">
+<a class="mp" href="#parte-1"><img alt="Row of small white robots at the edge of a lit stage" height="507" loading="lazy" src="../assets/quem-1.jpg" width="760"><span class="mp-n">1 · Where they are</span><b>“Are robots everywhere now?”</b><span class="mp-d">You want to know if the invasion is real.</span></a>
+<a class="mp" href="#parte-2"><img alt="Cardboard box held in a robot's metal gripper" height="507" loading="lazy" src="../assets/quem-2.jpg" width="760"><span class="mp-n">2 · How much they get done</span><b>“Does it work as well as a person?”</b><span class="mp-d">You want numbers, not a slick video.</span></a>
+<a class="mp" href="#parte-3"><img alt="Hourglass with blue sand next to a robot's foot" height="507" loading="lazy" src="../assets/quem-3.jpg" width="760"><span class="mp-n">3 · What’s coming in 2027</span><b>“How much time do I have?”</b><span class="mp-d">You want to tell set dates apart from promises.</span></a>
+<a class="mp" href="#parte-4"><img alt="Worn work gloves touched by the tip of a mechanical finger" height="507" loading="lazy" src="../assets/quem-4.jpg" width="760"><span class="mp-n">4 · What about your tasks</span><b>“Is my job on the list?”</b><span class="mp-d">You want to take a calm look at your day.</span></a>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Chart with the guide's topics: where they are, how much they get done, what's coming in 2027, the ten robots, in Brazil, and your task" height="788" loading="lazy" src="../assets/banner-grade-en.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">How to do it</p>
+<h2>From scare to answer in 3 steps</h2>
+<p class="sub">It works for the Walker S2 and for any robot that shows up on your phone.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Tell work apart from show</h3></header>
+<div class="quem"><span class="tag">You</span><p>Check whether the robot in the video is producing something or putting on a performance.</p></div>
+<p class="porque"><span>Why</span> In the first half of 2026, more than 60 out of 100 went to shows, research, and data collection.</p>
+<a class="ir" href="#parte-1">See where they went, in part 1</a></article>
+
+<article class="passo">
+<header><span class="n">2</span><h3>Look for the output number</h3></header>
+<div class="quem"><span class="tag">You</span><p>Look for how much it gets done compared with a person, and how many times someone had to help.</p></div>
+<div class="quem"><span class="tag ia">The AI</span><p>It can find this for you in a news story you paste in.</p></div>
+<p class="porque"><span>Why</span> Getting almost everything right at half the speed still doesn't replace anyone's shift.</p>
+<a class="ir" href="#parte-2">Do the math, in part 2</a></article>
+
+<article class="passo">
+<header><span class="n">3</span><h3>Compare it with your task</h3></header>
+<div class="quem"><span class="tag">You</span><p>Break your day into tasks and see which ones are like those being tested.</p></div>
+<p class="porque"><span>Why</span> The robot is being tested on tasks, not on whole jobs.</p>
+<a class="ir" href="#parte-4">Check your task, in part 4</a></article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">The 4 questions</p>
+<h2>Has the robot made it to work yet?</h2>
+<p class="sub">It has in some places, for some tasks, and almost always as a test. Take one question at a time.</p>
+<nav class="trilha" aria-label="The 4 questions"><a href="#parte-1">1. Where they are</a><a href="#parte-2">2. How much they get done</a><a href="#parte-3">3. What's coming in 2027</a><a href="#parte-4">4. And your task</a></nav>
+
+<article class="parte" id="parte-1" aria-labelledby="p1h">
+<div class="p-topo"><div>
+<h3 class="p-tit" id="p1h">Where did all those robots go?</h3>
+<p class="resposta">More than 38,000 were delivered worldwide from January to September 2026, according to the research firm Counterpoint. But in the first half of the year, <b>only 13 out of every 100 went to factories</b>. Most went to shows, research, and data collection.</p>
+</div><figure><img alt="Stage full of little white robots next to a factory conveyor belt with only two" height="505" loading="lazy" src="../assets/parte-1.jpg" width="900"></figure></div>
+<div class="lab">
+<h4>Out of every 100 robots in the first half of the year… Pick a destination</h4>
+<div class="ops" data-grupo role="group" aria-label="The destination"><button type="button" data-ver="show">Shows and performances</button><button type="button" data-ver="dados">Research and data</button><button type="button" data-ver="aten">Customer service</button><button type="button" data-ver="fab">Factory</button><button type="button" data-ver="arm">Warehouse</button></div>
+<div aria-live="polite">
+<div class="cx" data-caso="show"><h5>About 34 out of 100</h5><p>Dancing, racing, fighting, and event attractions. It's what shows up most on your phone, and it was the biggest destination.</p></div>
+<div class="cx" data-caso="dados"><h5>27 out of 100</h5><p>They went to labs and to record movements. That's how a robot trains: by repeating the task so the program can learn.</p></div>
+<div class="cx" data-caso="aten"><h5>19 out of 100</h5><p>Front desks, guiding visitors, and stores. In the third quarter, this use drove growth the most.</p></div>
+<div class="cx" data-caso="fab"><h5>13 out of 100</h5><p>Production lines and parts sorting. It's not much, but the share grew compared with 2025.</p></div>
+<div class="cx" data-caso="arm"><h5>5 out of 100</h5><p>Moving boxes in warehouses. It's the scene you see most in videos of robots working, and it was the smallest of these five shares.</p></div>
+</div>
+<p class="mini">Rounded figures from Counterpoint. They don't add up to 100 because there are other uses.</p>
+</div>
+<!-- SEM-FAZER: parte só para entender onde os robôs estão; não há nada a executar -->
+<div class="quiz"><h4>Check that it's clear</h4>
+<p>Rui read: “robot deliveries grew almost 300% in one year.” What can Rui conclude?</p>
+<div class="ops"><button type="button" data-q="The number doesn't say where they went. Most of them did not go to factories.">That factories are already full of robots</button><button type="button" data-q="ok|Right. It grew a lot from a small base, and the main destination was somewhere else.">That there are more robots, but where?</button><button type="button" data-q="Counterpoint counted deliveries, not just announcements. The growth is real.">That the number is just company hype</button></div>
+<p class="dito" aria-live="polite"></p></div>
+<div class="fundo"><h4>Dig deeper</h4>
+<details><summary>Does everyone count the same way?</summary><p>No. For the first half of the year, Counterpoint counted more than 22,000. Another research firm, SAG, counted 19,100, and IDC came close to 25,000. The size varies, but the direction is the same.</p></details>
+<details><summary>What about the run faster than Bolt's?</summary><p>It's true: Tiangong Ultra ran 100 meters in 8.64 seconds in August 2026. The human record is 9.58. But running on a track isn't the same as carrying boxes for eight hours. It's in the <a href="#robos">table</a>, along with the robot that fights and the one that becomes a monk.</p></details>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> it's like counting how many cars were sold without saying that most of them stayed in the showroom.</p>
+<p class="guarde"><span>Remember this</span> The invasion started on stage, not in the factory.</p>
+</article>
+
+<article class="parte" id="parte-2" aria-labelledby="p2h">
+<div class="p-topo"><div>
+<h3 class="p-tit" id="p2h">Does it get as much done as a person?</h3>
+<p class="resposta">Not yet. UBTECH, the maker of Walker S2, says it gets done <b>30% to 50% of what a person does</b>, and only on some tasks, like stacking boxes and checking quality. This figure is from January 2026. We didn't find a newer one.</p>
+</div><figure><img alt="A tall stack of boxes next to a half-finished one, with a robot hand adding another" height="505" loading="lazy" src="../assets/parte-2.jpg" width="900"></figure></div>
+<div class="lab">
+<h4>Pick a case and see what the number means</h4>
+<div class="ops" data-grupo role="group" aria-label="The case"><button type="button" data-ver="hoje">Walker S2 in 2026</button><button type="button" data-ver="meta">The 80% goal</button><button type="button" data-ver="atlas">Atlas on an 8-hour shift</button></div>
+<div aria-live="polite">
+<div class="cx" data-caso="hoje"><h5>You stack 100 boxes. It stacks 30 to 50</h5><p>In the same amount of time. The difference is that it doesn't stop for lunch, and the maker says it swaps its own battery in about three minutes.</p></div>
+<div class="cx" data-caso="meta"><h5>You stack 100. It would stack 80</h5><p>That is UBTECH's goal for 2027, not a result. An analyst quoted by the Financial Times thinks 80% may already be enough, because a robot takes no breaks or vacations.</p></div>
+<div class="cx" data-caso="atlas"><h5>About 24 calls for help</h5><p>In the December test, it needed help about every 20 minutes. At the same pace over a full shift, that would be 24 times.</p></div>
+</div>
+<p class="mini">The box and help counts are our own math, to give you a sense of scale. They are not measurements.</p>
+</div>
+<!-- SEM-FAZER: parte para entender o número; o que fazer com ele está na parte 4 -->
+<div class="quiz"><h4>Check that it's clear</h4>
+<p>A news story says: “Atlas robot gets 98% right at the factory.” What is missing from that sentence?</p>
+<div class="ops"><button type="button" data-q="It took place inside a Hyundai factory, in a separate test area.">That the test was far from any factory</button><button type="button" data-q="That may be interesting, but it doesn't change what the 98% means.">That the robot is expensive to buy</button><button type="button" data-q="ok|Right. The 98% counts the times someone helped, and the robot needs to double its speed.">That people helped with part of it</button></div>
+<p class="dito" aria-live="polite"></p></div>
+<div class="fundo"><h4>Dig deeper</h4>
+<details><summary>What was the Atlas test?</summary><p>It lasted one week, in a test area inside the Hyundai factory in Georgia, in the United States. Atlas sorted trim parts into assembly order. It finished 98% of the sequences and needed help in 9.5% of cases. Many of those times, a spoken correction was all it took. Boston Dynamics itself says it is aiming for double the speed. The numbers are the company's own, and no one outside has checked them.</p></details>
+<details><summary>If it gets less done, why do factories buy it?</summary><p>According to UBTECH, out of fear of falling behind the competition. The company also says that each robot in use creates data that teaches the next ones.</p></details>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> it's the new helper in the first month. The work gets done, but they call you now and then and take twice as long.</p>
+<p class="guarde"><span>Remember this</span> Ask two things: how much it gets done and how often it asks for help.</p>
+</article>
+
+<article class="parte" id="parte-3" aria-labelledby="p3h">
+<div class="p-topo"><div>
+<h3 class="p-tit" id="p3h">What is on the calendar for 2027?</h3>
+<p class="resposta">More tests, bigger goals and one famous promise. <b>In the sources we read, routine use of Atlas at Hyundai is only planned for 2028.</b> A test, a goal and a prediction are different things, and the news often mixes up all three.</p>
+</div><figure><img alt="Robot seen from behind in front of a half-open factory gate, with blue light coming out" height="505" loading="lazy" src="../assets/parte-3.jpg" width="900"></figure></div>
+<div class="lab">
+<h4>Pick a date and see what it promises</h4>
+<div class="ops" data-grupo role="group" aria-label="The date"><button type="button" data-ver="ini">Early 2027</button><button type="button" data-ver="ano">By the end of the year</button><button type="button" data-ver="fim">October to December</button><button type="button" data-ver="br">In Brazil</button><button type="button" data-ver="d28">2028</button></div>
+<div aria-live="polite">
+<div class="cx" data-caso="ini"><h5>It's a test</h5><p>Atlas starts being tested at GlobalFoundries, a chipmaker. The companies did not say how many robots or which tasks.</p></div>
+<div class="cx" data-caso="ano"><h5>It's a goal</h5><p>UBTECH wants to reach 80% of a person's productivity and be able to build 10,000 industrial robots a year.</p></div>
+<div class="cx" data-caso="fim"><h5>It's the owner's prediction</h5><p>Elon Musk expects a useful Optimus, made in large numbers, by around the end of 2027. Production began in October 2026.</p></div>
+<div class="cx" data-caso="br"><h5>It's a test, at car dealers</h5><p>Omoda &amp; Jaecoo, part of the Chinese group Chery, announced humanoid robots in dealerships starting in 2027.</p></div>
+<div class="cx" data-caso="d28"><h5>It's a plan for use</h5><p>Hyundai plans to put Atlas to work sorting parts at its Georgia factory. Car assembly won't come until 2030 at the earliest.</p></div>
+</div>
+</div>
+<!-- SEM-FAZER: parte para entender as datas; não há nada a executar -->
+<div class="quiz"><h4>Check that it's clear</h4>
+<p>Nina read: “in 2027, a robot will do 80% of a person's work.” How should Nina repeat this?</p>
+<div class="ops"><button type="button" data-q="ok|Right. It's the maker's goal, and it applies to the tasks the robot already does.">“The maker has a goal of reaching 80%”</button><button type="button" data-q="It hasn't happened yet. A goal is not a result.">“Tests have already proven it hits 80%”</button><button type="button" data-q="You can't say that either. It may get there.">“That's made up and will never happen”</button></div>
+<p class="dito" aria-live="polite"></p></div>
+<div class="fundo"><h4>Going deeper</h4>
+<details><summary>What about a robot that fixes your car at your house?</summary><p>Musk talked about this at the Tesla shareholder meeting in December 2026. It's an idea, with no date.</p></details>
+<details><summary>What about a robot for our homes?</summary><p>NEO, from 1X, is available for preorder at US$20,000. The company promised the first deliveries for 2026, and as of December 22 we found none confirmed to a consumer. For a task the robot doesn't know, the owner can book a 1X employee to guide it remotely.</p></details>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> it's the “coming soon” sign on a store. It tells you the plan. Only an open door tells you it has arrived.</p>
+<p class="guarde"><span>Remember this</span> Before you worry about a date, check whether it's a test, a goal or a prediction.</p>
+</article>
+
+<article class="parte" id="parte-4" aria-labelledby="p4h">
+<div class="p-topo"><div>
+<h3 class="p-tit" id="p4h">Is your task one of them?</h3>
+<p class="resposta">Look at the task, not the job title. <b>The ones already being tested are repetitive, with similar objects and a fixed location.</b> Your job may have one like that among ten that aren't. The three questions below help you see this.</p>
+</div><figure><img alt="Blank badge between a work glove and a mechanical hand" height="505" loading="lazy" src="../assets/parte-4.jpg" width="900"></figure></div>
+<div class="lab">
+<h4>Pick the task most like yours</h4>
+<div class="ops" data-grupo role="group" aria-label="The task"><button type="button" data-ver="cx">Stacking boxes</button><button type="button" data-ver="lev">Carrying boxes around a warehouse</button><button type="button" data-ver="pec">Sorting or checking parts</button><button type="button" data-ver="bal">Greeting customers</button><button type="button" data-ver="var">Fixing, caring, improvising</button></div>
+<div aria-live="polite">
+<div class="cx" data-caso="cx"><h5>Robots already do it, but slower</h5><p>This is where UBTECH says they reach 30% to 50% of what a person does. If this is your case, keep a close eye on it.</p></div>
+<div class="cx" data-caso="lev"><h5>Few robots, and no output number</h5><p>Of the robots delivered in the first half of the year, 5 out of 100 went to warehouses. UBTECH's 30% to 50% doesn't cover this task, and we found no other number.</p></div>
+<div class="cx" data-caso="pec"><h5>Being tested, with help</h5><p>This is Atlas's task at Hyundai, with use expected in 2028. Quality checking is also on UBTECH's list.</p></div>
+<div class="cx" data-caso="bal"><h5>Already in stores and at events</h5><p>They usually give directions and answer common questions. In Brazil, testing at car dealerships starts in 2027.</p></div>
+<div class="cx" data-caso="var"><h5>We found no published number</h5><p>Every case is different, and this is still hard for robots. It doesn't mean it will never happen. It means nobody has shown it yet.</p></div>
+</div>
+</div>
+<div class="faca-cab"><p class="kicker">How to do it</p>
+<h4 class="faca-t">Three questions for the next news story</h4></div>
+<ol class="faz">
+<li><div><h5>You ask</h5><p>“How much work does it get done, compared with a person?”</p></div><div><h5>A good answer includes</h5><p>A percentage, the exact task, and who measured it.</p></div><div><h5>If the answer is vague</h5><p>“Works like a person” is not a number.</p></div></li>
+<li><div><h5>You ask</h5><p>“How often does someone need to step in and help?”</p></div><div><h5>A good answer includes</h5><p>A time, like “every 20 minutes,” and what kind of help.</p></div><div><h5>If the answer is vague</h5><p>Only a success rate? Ask if it counts the times it got help.</p></div></li>
+<li><div><h5>You ask</h5><p>“Did the company that tested it buy more?”</p></div><div><h5>A good answer includes</h5><p>A second order, with a quantity and a date.</p></div><div><h5>If the answer is vague</h5><p>“Partnership” and “interest” are not purchases.</p></div></li>
+</ol>
+<!-- SEM-PERGUNTA: a parte já é feita de perguntas prontas para usar -->
+<div class="fundo"><h4>Dig deeper</h4>
+<details><summary>Why does the third question matter most?</summary><p>Because the first robot may be there out of curiosity or for publicity. A company that uses it for months and buys again shows it was worth it. That is our own reading.</p></details>
+<details><summary>I found out my task is being tested. Now what?</summary><p>Notice where the robot still calls for someone: a part out of place, a torn box, an unusual order. The one who solves that is a person. Learning that part, and learning to work alongside the machine, is a start. It is not a guarantee.</p></details>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> the ATM took over cash withdrawals. The hard conversations stayed with the bank manager.</p>
+<p class="guarde"><span>Remember this</span> Robots are tested on tasks. Look at yours, one by one.</p>
+</article>
+
+<div class="lado" id="robos"><h3>Ten robots, by place</h3>
+<p class="sub">The grouping is our own reading. “The company” means that only the maker says so.</p>
+<div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Robot</th><th>Place</th><th>What it has done, with numbers</th><th>Who says so</th><th>When and source</th></tr></thead><tbody>
+<tr><th>Walker S2, by UBTECH</th><td data-c="Place">Factory</td><td data-c="What it has done">Does 30% to 50% of a person's work in some tasks. Swaps its own battery in about 3 minutes</td><td data-c="Who says so">the company, to the Financial Times</td><td data-c="When and source">January 2026 · <a href="https://e.vnexpress.net/news/tech/tech-news/humanoid-robots-only-half-as-efficient-as-humans-says-third-largest-global-maker-ubtech-5009929.html" target="_blank" rel="noopener">VnExpress</a> and <a href="https://www.robotics247.com/article/ubtech_robotics_walker_s2_humanoid_robot_offers_autonomous_battery_swap_capabilities" target="_blank" rel="noopener">Robotics 24/7</a></td></tr>
+<tr><th>Atlas, by Boston Dynamics</th><td data-c="Place">Factory (testing)</td><td data-c="What it has done">Sorted parts in the order the car is assembled. Completed 98% of the sequences, counting those where it got help. About one assist every 20 minutes</td><td data-c="Who says so">the company</td><td data-c="When and source">December 2026 · <a href="https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work" target="_blank" rel="noopener">Boston Dynamics</a></td></tr>
+<tr><th>Optimus, by Tesla</th><td data-c="Place">Factory (promised)</td><td data-c="What it has done">Production began in October 2026. Musk predicts it will be useful and made in large numbers by around the end of 2027</td><td data-c="Who says so">Elon Musk, to shareholders</td><td data-c="When and source">December 2026 · <a href="https://notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more" target="_blank" rel="noopener">Not a Tesla App</a></td></tr>
+<tr><th>NEO, by 1X</th><td data-c="Place">Home (preorder)</td><td data-c="What it has done">US$20,000. We found no confirmed delivery to a consumer as of December 22</td><td data-c="Who says so">the company, on the price</td><td data-c="When and source">seen on December 28, 2026 · <a href="https://www.1x.tech/discover/neo-home-robot" target="_blank" rel="noopener">1X</a></td></tr>
+<tr><th>U1, by UBTECH</th><td data-c="Place">Home (companion)</td><td data-c="What it has done">Silicone skin, made for conversation, not cleaning. 119,800 yuan for just the waist-up version. 13,361 orders</td><td data-c="Who says so">the company; the press confirms deliveries have started</td><td data-c="When and source">September 2026 · <a href="https://pandaily.com/ubtech-uworld-u1-mass-deliveries-consumer-humanoid" target="_blank" rel="noopener">Pandaily</a></td></tr>
+<tr><th>Tiangong Ultra</th><td data-c="Place">Show (race)</td><td data-c="What it has done">100 meters in 8.64 s. The human record is 9.58 s</td><td data-c="Who says so">Reuters, at the event</td><td data-c="When and source">August 26, 2026 · <a href="https://www.thestar.com.my/tech/tech-news/2026/08/26/robot-olympics-ends-with-humanoid039s-864-second-100m-nearly-a-second-faster-than-bolt" target="_blank" rel="noopener">Reuters, in The Star</a></td></tr>
+<tr><th>T800, by EngineAI</th><td data-c="Place">Show (fighting)</td><td data-c="What it has done">Launched for industry and services, starting at 180,000 yuan. Became famous in a fighting league with 32 teams</td><td data-c="Who says so">the company; the press saw the fight</td><td data-c="When and source">December 2025 and July 2026 · <a href="https://www.globaltimes.cn/page/202512/1349581.shtml" target="_blank" rel="noopener">Global Times</a> and <a href="https://futurism.com/robots-and-machines/humanoid-robot-cage-match-head" target="_blank" rel="noopener">Futurism</a></td></tr>
+<tr><th>H2-X, by Unitree</th><td data-c="Place">Show (video)</td><td data-c="What it has done">Kicks a car door and jumps off a 4-meter (13-foot) platform. The rescue scenes are staged</td><td data-c="Who says so">the company, which says it did not speed up the video</td><td data-c="When and source">October 21, 2026 · <a href="https://www.humanoidsdaily.com/news/unitree-h2-x-kung-fu-guardian-video" target="_blank" rel="noopener">Humanoids Daily</a></td></tr>
+<tr><th>Gabi</th><td data-c="Place">Temple, in Seoul</td><td data-c="What it has done">Became a monk in a Buddhist ceremony. One of its five rules: don't overcharge the battery</td><td data-c="Who says so">the Jogye Buddhist order</td><td data-c="When and source">May 6, 2026 · <a href="https://e.vnexpress.net/news/tech/tech-news/world-s-first-robot-monk-ordained-at-south-korean-temple-5071825.html" target="_blank" rel="noopener">VnExpress</a></td></tr>
+<tr><th>Buddharoid</th><td data-c="Place">Temple, in Japan</td><td data-c="What it has done">Answers questions based on Buddhist texts. The university says it may one day help with some rituals or even take them over</td><td data-c="Who says so">Kyoto University</td><td data-c="When and source">February 2026 · <a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2026/02/26/university-unveils-ai-powered-buddhist-monk-robot" target="_blank" rel="noopener">The Star</a></td></tr>
+</tbody></table></div>
+<p class="sub" style="margin-top:16px">In October 2026, Beijing also put robots through 14 rescue, inspection, and city service events. There were humanoids, four-legged robots, and robots on wheels. One of the humanoids <a href="https://www.ecns.cn/hd/2026-10-19/detail-ihfmcrte5292970.shtml" target="_blank" rel="noopener">fell on the ramp</a>.</p><script>addEventListener('load',function(){if(location.hash!=='#robos')return;var m=0;['wheel','touchstart','keydown'].forEach(function(e){addEventListener(e,function(){m=1},{once:true,passive:true})});var v=function(){if(!m)document.getElementById('robos').scrollIntoView({behavior:'instant'})};(document.fonts?document.fonts.ready:Promise.resolve()).then(function(){v();setTimeout(v,900)})})</script></div>
+
+<div class="lado"><h3>The 4 questions side by side</h3>
+<div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Question</th><th>Short answer</th><th>What to do with it</th></tr></thead><tbody>
+<tr><th>1 · Where they are</th><td data-c="Short answer">more on stage and in the lab than in the factory</td><td data-c="What to do with it">look at where they go, not just how many</td></tr>
+<tr><th>2 · How much they get done</th><td data-c="Short answer">30% to 50%, on some tasks, the company says</td><td data-c="What to do with it">also ask how many times they get help</td></tr>
+<tr><th>3 · What's coming in 2027</th><td data-c="Short answer">tests, goals, and one prediction</td><td data-c="What to do with it">don't read a goal as a fact</td></tr>
+<tr><th>4 · What about your task</th><td data-c="Short answer">repetitive ones are first in line</td><td data-c="What to do with it">break your day down into tasks</td></tr>
+</tbody></table></div></div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Key questions</p>
+<h2>Two questions that stop everyone</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>What about Brazil?</h3>
+<p class="sub">What we found with a date is a trial at car dealers. In the sources we read, we found no use in Brazilian factories.</p>
+<figure class="q-img"><img alt="Empty car dealership at night, with a white robot next to the front desk" height="507" loading="lazy" src="../assets/questao-1.jpg" width="760"/></figure>
+<div class="duas">
+<div class="bloco">
+<h3>What was announced</h3>
+<ul class="lista sim">
+<li><div><strong>Trial at car dealers starting in 2027</strong><span>by Omoda &amp; Jaecoo, <a href="https://www.vrum.com.br/mercado/2026/12/7557821-omoda-jaecoo-vai-testar-robos-humanoides-no-brasil-em-2027.html" target="_blank" rel="noopener">according to Vrum</a>.</span></div></li>
+<li><div><strong>The robots are from AiMOGA</strong><span>part of the same group, Chery. The company reports more than 3,000 robots sold in three years.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What we still don't know</h3>
+<ul class="lista">
+<li><div><strong>How many robots, and at which dealers?</strong><span>we couldn't find out.</span></div></li>
+<li><div><strong>Can it help customers on its own?</strong><span>that's a good question to ask at the front desk.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> it's the fast-food kiosk. At first it showed up in only a few restaurants, and lots of people went just to see it.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>Will I lose my job in 2027?</h3>
+<p class="sub">No one can promise you will or you won't. You can look at the signs on both sides.</p>
+<figure class="q-img"><img alt="Hard hat on a workbench and, behind it, a robot arm stopped mid-motion" height="507" loading="lazy" src="../assets/questao-2.jpg" width="760"/></figure>
+<div class="duas">
+<div class="bloco">
+<h3>Reasons to stay calm</h3>
+<ul class="lista sim">
+<li><div><strong>It's still slow and asks for help</strong><span>the manufacturers say so themselves.</span></div></li>
+<li><div><strong>The biggest plan with a date is for 2028</strong><span>and it starts with just one task: sorting parts.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Reasons to pay attention</h3>
+<ul class="lista">
+<li><div><strong>Factories aren't waiting for 100%</strong><span>they're already buying at 30% to 50%, according to UBTECH.</span></div></li>
+<li><div><strong>The pace is fast</strong><span>deliveries in the half-year were almost four times those of a year earlier.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> a cloud in the sky isn't a flood. Even so, you check the forecast before heading out.</p>
+</div>
+</div></section>
+
+<!-- SEM-IA: guia só de leitura; não chama IA nem API -->
+
+<section id="quanto-custa"><div class="wrap">
+<p class="kicker">How much it costs</p>
+<h2>Reading is free. The prices listed are for the robots</h2>
+<p class="sub">You pay nothing for this guide and don't need a subscription. There are no usage fees.</p>
+<div class="duas">
+<div class="bloco"><h3>🤖 What the robots cost</h3><p class="mut">The prices we found are in the <a href="#robos">table</a>, with the date. We found no price for Walker S2 or Atlas. Check with the maker before you count on any amount.</p></div>
+<div class="bloco"><h3>🧠 The ready-made prompt (optional)</h3><p class="mut">If you paste the prompt into the AI you already use, the chat counts against your plan's limit. Check the price on the official website.</p></div>
+</div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Before you start</p>
+<h2>What you need, and what this guide doesn't promise</h2>
+<div class="duas">
+<div class="bloco">
+<h3>You need</h3>
+<ul class="lista sim">
+<li><div><strong>Ten minutes.</strong><span>You can read it on your phone, one question at a time.</span></div></li>
+<li><div><strong>A list of your tasks, if you want to practice.</strong><span>Five or six lines about your day are enough.</span></div></li>
+<li><div><strong>An AI chatbot, if you want help.</strong><span>The one you already use will do.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>This guide doesn't promise</h3>
+<ul class="lista">
+<li><div><strong>To predict what happens to your job.</strong><span>It shows what has already been tested, not what will happen to you.</span></div></li>
+<li><div><strong>To check the manufacturers' numbers.</strong><span>When only the company says so, we tell you.</span></div></li>
+<li><div><strong>A test of our own.</strong><span>INEMA researched and wrote up the topic. It didn't see or test the robots.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<!-- SEM-KIT: projeto só de documentação, sem programa para baixar -->
+
+<section id="traz"><div class="wrap">
+<p class="kicker">What's in the guide</p>
+<h2>Everything you'll find here, in one list</h2>
+<p class="sub">This guide helps you see where robots already work and take a calm look at your own task. For that, you get:</p>
+<div class="duas">
+<div class="bloco"><h3>About the robots</h3><ul class="lista sim">
+<li><div><strong><a href="#parte-1">Where they went</a></strong><span>out of every 100, how many are on stage and how many are in the factory.</span></div></li>
+<li><div><strong><a href="#parte-2">The performance math</a></strong><span>what 30%, 50% and 98% mean.</span></div></li>
+<li><div><strong><a href="#robos">The ten robots</a></strong><span>with a number, who says so, date and source.</span></div></li>
+</ul></div>
+<div class="bloco"><h3>About you</h3><ul class="lista sim">
+<li><div><strong><a href="#parte-3">The 2027 dates</a></strong><span>what is a test, a goal and a prediction.</span></div></li>
+<li><div><strong><a href="#parte-4">The three questions</a></strong><span>with what a good answer needs to include.</span></div></li>
+<li><div><strong><a href="#comecar">The ready-made prompt</a></strong><span>so your AI can look at your tasks with you.</span></div></li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">Start now</p>
+<h2>Look at your tasks with your AI</h2>
+<ol class="tres">
+<li><p>Write down five or six things you do in a workday.</p></li>
+<li><p>Paste the prompt below into your AI, then your list. Don't include client names or company secrets.</p></li>
+<li><p>See which tasks look like the ones being tested. For the next news story, use the <a href="#parte-4">three questions</a>.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>The text is for the AI. You just need to copy it.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
+</div>
+<pre id="pedidoTxt">I'm going to paste a list of tasks from my job. Help me see which ones look like what humanoid robots already do in tests. Use plain language, don't scare me, and don't promise anything. Use these facts, with their dates: a) Walker S2: the maker, UBTECH, said in January 2026 that it performs at 30% to 50% of a person's level, only on tasks like stacking boxes and checking quality; its goal is 80% by 2027. b) Atlas: in December 2026, Boston Dynamics reported that 98% of parts sequences were completed during a week of testing, counting the ones where it had help, with help about once every 20 minutes, and a speed that needs to double; Hyundai expects to use it in 2028. c) In the first half of 2026, 13 out of every 100 robots delivered went to factories and 5 to warehouses. 1) Make a table with each of my tasks and one of these labels: similar to what is already being tested; only partly similar; no data to say. Explain in one sentence. 2) Say at what point in each task a person handles the unexpected. 3) Suggest one thing I can learn to handle that point better. 4) If I paste a news story about a robot, answer with the passage that supports your answer: how well does it perform compared with a person? How often does someone help it? Did the company that tested it buy more? If the text doesn't say, write "it doesn't say." Don't make up numbers or sources, and don't say that I will or won't lose my job. Wait for me to paste the list.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>Just want to understand?</h3><p class="mut">Read the <a href="#jeitos">four questions</a> and the <a href="#robos">robot table</a>. You don't need to paste anything.</p></div>
+<div class="bloco"><h3>Where to download?</h3><p class="mut">There's nothing to install. The text of this guide is at <a href="https://github.com/inematds/robot-invasao2027" target="_blank" rel="noopener">github.com/inematds/robot-invasao2027</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">The <a href="https://github.com/inematds/robot-invasao2027/blob/main/README.en.md" target="_blank" rel="noopener">README</a> sums up the facts, the sources, and how the topic was documented.</p></div>
+</div>
+</div></div></section>
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Videos</p>
+<h2>Watch the project on video</h2>
+
+<!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
+
+
+<!-- VIDEOS:FIM -->
+</div></section>
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Measured</p>
+<h2>Four numbers, and who is behind each one</h2>
+<div class="numeros">
+<div class="numero"><b>38,000</b><span>humanoid robots delivered, or more, from January to September 2026. Estimate by Counterpoint.</span></div>
+<div class="numero"><b>13 in 100</b><span>went to factories in the first half of the year. Also from Counterpoint.</span></div>
+<div class="numero"><b>30% to 50%</b><span>of a person's output, on some tasks. This is from UBTECH, about its own robot.</span></div>
+<div class="numero"><b>20 min</b><span>is the average time between one assist and the next in the Atlas test. This is from Boston Dynamics.</span></div>
+</div>
+<p class="sub fonte">Checked on December 28, 2026. INEMA did not test or measure any robot.</p>
+</div></section>
+
+<section id="fontes"><div class="wrap">
+<p class="kicker">Sources</p>
+<h2>Where to read more, and what each piece covers</h2>
+<p class="sub">Almost everything is in English.</p>
+<div class="duas">
+<div class="bloco"><h3>How many there are and where they went</h3><ul class="lista sim">
+<li><div><strong><a href="https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026" target="_blank" rel="noopener">Counterpoint, first half</a></strong><span>deliveries and the breakdown by use.</span></div></li>
+<li><div><strong><a href="https://www.unite.ai/humanoid-robot-shipments-q3-2026-service-deployments/" target="_blank" rel="noopener">Unite.AI</a></strong><span>the 38,000 in nine months and the growth of customer service.</span></div></li>
+<li><div><strong><a href="https://www.humanoidsdaily.com/news/counterpoint-q3-2026-humanoid-shipments-agibot-ubtech" target="_blank" rel="noopener">Humanoids Daily</a></strong><span>shows, research, and customer service in percentages.</span></div></li>
+</ul></div>
+<div class="bloco"><h3>How well they perform and what comes next</h3><ul class="lista sim">
+<li><div><strong><a href="https://roboticsandautomationnews.com/2026/12/20/boston-dynamics-reports-98-percent-parts-sequencing-completion-rate-in-atlas-factory-trial/109098/" target="_blank" rel="noopener">Robotics &amp; Automation News</a></strong><span>the Atlas trial and why it is not independent proof.</span></div></li>
+<li><div><strong><a href="https://koreaherald.com/article/10972825" target="_blank" rel="noopener">The Korea Herald</a></strong><span>Hyundai's plans for 2028 and 2030.</span></div></li>
+<li><div><strong><a href="https://www.humanoidsdaily.com/news/boston-dynamics-globalfoundries-spot-atlas-early-adopter" target="_blank" rel="noopener">Humanoids Daily</a></strong><span>the Atlas trial at the chipmaker.</span></div></li>
+<li><div><strong><a href="https://kyodonewsprwire.jp/index.php/release/202511179261" target="_blank" rel="noopener">UBTECH press release</a></strong><span>the goal of making 10,000 a year in 2027.</span></div></li>
+</ul></div>
+</div>
+<p class="sub" style="margin-top:22px">Other guides of ours: <a href="https://inematds.github.io/humanoides-sem-propaganda/guia/" target="_blank" rel="noopener">Humanoides sem Propaganda</a>, with 12 robots sorted into for sale, in testing, and announcement only, and <a href="https://inematds.github.io/robot-seg/guia/" target="_blank" rel="noopener">Robô Guarda</a>, about the robot that already scolds people on the street.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Questions</p>
+<h2>Questions from someone who just finished reading</h2>
+<div class="faq">
+<details><summary>So is 2027 the year of the invasion?</summary><p>On stage, it has already happened. In factories, 2027 is a year of more testing and bigger goals. If the companies that tested them buy again, that changes things.</p></details>
+<details><summary>Does half the output mean two robots do the work of one person?</summary><p>It's not that simple. The number applies to some tasks, in the best case. It doesn't count help from people, maintenance, or the price of the robot.</p></details>
+<details><summary>How is this different from Humanoides sem Propaganda?</summary><p>There, you check whether a robot news story holds up. Here, you look at the work: how much the robot gets done and whether your task is like the ones being tested.</p></details>
+<details><summary>Did you see the robot working?</summary><p>No. INEMA read what was published, compared the sources, and documented it.</p></details>
+<details><summary>I found a different number. Now what?</summary><p>That can happen: things change fast. Check the date and who is making the claim. Go with the most recent one that an outside party has checked.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho" id="fecho"><div class="wrap">
+<h2>What part of your work would you hand to a robot?</h2>
+<p>The Robô no Trabalho guide is free at inema.club, right on the web.</p>
+<div class="cta"><a class="btn" href="#comecar">Copy the prompt and start</a></div>
+<p class="tresv"><a href="#parte-2">How much they get done</a> <span>·</span> <a href="#robos">The ten robots</a> <span>·</span> <a href="#parte-4">Your task</a></p>
+</div></section>
+
+<script>document.addEventListener('DOMContentLoaded',function(){var a=document.querySelector('.passa a[href="#comecar"]');if(a)a.textContent='Take it to my AI';document.querySelectorAll('a.btn[href="#comecar"]').forEach(function(b){b.addEventListener('click',function(){var c=document.getElementById('copiar');if(c)c.click()})})})</script>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <span>Robô no Trabalho · an INEMA guide</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/robot-invasao2027" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Light theme</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Light theme", "temaEscuro": "Dark theme", "copiado": "Copied", "avisoCopiado": "Prompt copied.", "selecione": "Select the text and copy", "pausar": "Pause", "repetir": "Replay", "proximo": "Next: ", "voltar": "Back: ", "pegar": "Get the kit", "ainda": "Not quite. "};
+(function(){
+  var K='robot-invasao2027-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+/* Formato 2.1: uma parte aberta por vez, desenho por casos e pergunta. Serve para qualquer número de partes. Textos em T. */
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+  var partes=$$('.parte'), tri=$('.trilha'), links=tri?$$('a',tri):[];
+  var nome=function(i){return links[i]?links[i].textContent.replace(/^\d+\.\s*/,''):''};
+  document.documentElement.classList.add('js');
+  var topo=tri||partes[0], anc=document.createElement('div');
+  if(topo){ anc.className='ancora'; topo.parentNode.insertBefore(anc,topo); }
+  function abre(n,rola){
+    if(partes.length<2) return;
+    partes.forEach(function(p,i){ if(i+1===n) p.removeAttribute('hidden'); else p.setAttribute('hidden','onbeforematch' in document.body?'until-found':''); });
+    links.forEach(function(a,i){ if(i+1===n){a.setAttribute('aria-current','step');a.classList.add('visto')} else a.removeAttribute('aria-current'); });
+    var at=links[n-1]; if(at) tri.scrollLeft=at.offsetLeft-tri.offsetLeft-(tri.clientWidth-at.offsetWidth)/2;   /* muitas partes no celular: a ativa fica à vista */
+    if(rola){ anc.scrollIntoView(); var h=$('.p-tit',partes[n-1]); if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})} }
+  }
+  partes.forEach(function(p,i){
+    var d=document.createElement('div'); d.className='passa';
+    function bt(h,t,c){var a=document.createElement('a');a.className=c;a.href=h;a.textContent=t;d.appendChild(a)}
+    if(i<partes.length-1) bt('#parte-'+(i+2),T.proximo+nome(i+1),'btn'); else if($('#comecar')) bt('#comecar',T.pegar,'btn');
+    if(i) bt('#parte-'+i,T.voltar+nome(i-1),'btn ghost');
+    p.appendChild(d); p.addEventListener('beforematch',function(){abre(i+1)});
+  });
+  function daUrl(rola){ var m=/^#parte-(\d+)$/.exec(location.hash); if(m&&partes[m[1]-1]) abre(+m[1],rola); }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#parte-"]'); if(!a||!$(a.getAttribute('href'))) return;
+    e.preventDefault(); var h=a.getAttribute('href'); if(location.hash!==h) history.pushState(null,'',h);
+    daUrl(true);
+    if(partes.length<2) $(h).scrollIntoView();
+    if(a.classList.contains('ir')){ var f=$(h+' .faca-cab'); if(f) f.scrollIntoView(); }
+  });
+  addEventListener('popstate',function(){daUrl(true)}); addEventListener('hashchange',function(){daUrl(true)});
+  abre(1); daUrl(true);
+
+  /* desenho: a escolha de cada grupo forma o caso ("a" ou "a+b") */
+  $$('.lab').forEach(function(L){
+    var gs=$$('[data-grupo]',L); if(!gs.length) return;
+    function pinta(){ var k=gs.map(function(g){var b=$('[aria-pressed=true]',g);return b?b.dataset.ver:''}).join('+');
+      $$('[data-caso]',L).forEach(function(c){ if(c.dataset.caso===k) c.removeAttribute('hidden'); else c.setAttribute('hidden','') }); }
+    gs.forEach(function(g){ var bs=$$('[data-ver]',g);
+      bs.forEach(function(b,i){ b.setAttribute('aria-pressed',i===0); b.addEventListener('click',function(){ bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)}); pinta(); }); }); });
+    pinta();
+  });
+
+  $$('.quiz').forEach(function(q){ var bs=$$('[data-q]',q); bs.forEach(function(b){ b.addEventListener('click',function(){
+    bs.forEach(function(x){delete x.dataset.r}); var t=b.dataset.q, ok=t.indexOf('ok|')===0;
+    b.dataset.r=ok?'certo':'errado'; $('.dito',q).textContent=ok?t.slice(3):T.ainda+t; }) }) });
+})();
+</script>
+</body>
+</html>
