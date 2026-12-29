@@ -12,6 +12,8 @@ A robot with a human-like body already does up to half of what a person does in 
 
 Full guide: **https://inematds.github.io/robot-invasao2027/guia/en/**
 
+🎬 Video: [Robot is up to half as productive as a factory worker on some tasks, maker says](https://www.youtube.com/watch?v=er2eFGSUs-k) (Short, 44 s, in Portuguese)
+
 ## Where the robots went
 
 More than 38,000 were delivered worldwide from January to September 2026, according to the [consulting firm Counterpoint](https://www.unite.ai/humanoid-robot-shipments-q3-2026-service-deployments/). The breakdown below is for the first half of the year, in rounded numbers. It doesn't add up to 100 because there are other uses.

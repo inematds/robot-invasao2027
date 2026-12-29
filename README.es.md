@@ -12,6 +12,8 @@ Un robot con cuerpo de persona ya rinde hasta la mitad de lo que rinde una perso
 
 Guía completa: **https://inematds.github.io/robot-invasao2027/guia/es/**
 
+🎬 Video: [Un robot rinde hasta la mitad de lo que rinde un obrero en algunas tareas, según el fabricante](https://www.youtube.com/watch?v=er2eFGSUs-k) (Short, 44 s, en portugués)
+
 ## Adónde fueron los robots
 
 Se entregaron más de 38 mil en el mundo de enero a septiembre de 2026, según la [consultora Counterpoint](https://www.unite.ai/humanoid-robot-shipments-q3-2026-service-deployments/). La división de abajo es del primer semestre, en números redondeados. La suma no da 100 porque hay otros usos.

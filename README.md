@@ -12,6 +12,8 @@ Um robô com corpo de gente já rende até metade de uma pessoa em tarefas como 
 
 Guia completo: **https://inematds.github.io/robot-invasao2027/guia/**
 
+🎬 Vídeo: [Robô rende até metade de um operário em algumas tarefas, diz a fabricante](https://www.youtube.com/watch?v=er2eFGSUs-k) (Short, 44 s)
+
 ## Para onde foram os robôs
 
 Mais de 38 mil foram entregues no mundo de janeiro a setembro de 2026, segundo a [consultoria Counterpoint](https://www.unite.ai/humanoid-robot-shipments-q3-2026-service-deployments/). A divisão abaixo é do primeiro semestre, em números arredondados. A soma não dá 100 porque há outros usos.
