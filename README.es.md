@@ -6,7 +6,7 @@
 
 ## Qué es
 
-Un robot con cuerpo de persona ya rinde hasta la mitad de lo que rinde una persona en tareas como apilar cajas, y la meta para 2027 es el 80%. Lo dice la propia fabricante. Robô no Trabalho es una guía gratuita que muestra dónde están ya estos robots, cuánta ayuda todavía piden, qué está marcado para 2027 y cómo mirar tu tarea con tres preguntas. Es para quien trabaja y no es técnico. Es solo para leer: no hay ningún programa que instalar. INEMA no probó ningún robot.
+Un robot con cuerpo de persona ya rinde hasta la mitad de lo que rinde una persona en tareas como apilar cajas, y la meta para 2027 es el 80%. Lo dice la propia empresa que fabrica el robot. Robô no Trabalho es una guía gratuita que muestra dónde están ya estos robots, cuánta ayuda todavía piden, qué está marcado para 2027 y cómo mirar tu tarea con tres preguntas. Es para quien trabaja y no es técnico. Es solo para leer: no hay ningún programa que instalar. INEMA no probó ningún robot.
 
 ## 📖 Guía de uso
 
@@ -18,7 +18,7 @@ Se entregaron más de 38 mil en el mundo de enero a septiembre de 2026, según l
 
 | Destino | De cada 100 robots |
 |---|---|
-| Show y presentaciones | 34 |
+| Espectáculos y presentaciones | 34 |
 | Investigación y datos | 27 |
 | Atención al público | 19 |
 | Fábrica | 13 |
@@ -31,7 +31,7 @@ Fuentes de la división: [Counterpoint](https://counterpointresearch.com/en/insi
 - **Walker S2:** del 30% al 50% de lo que rinde una persona, solo en algunas tareas, como apilar cajas y revisar la calidad. Lo dice UBTECH, la fabricante, en enero de 2026. Su meta para 2027 es el 80%.
 - **Atlas:** 98% de las secuencias de piezas completas en una semana de prueba, contando las que tuvieron ayuda. Una ayuda cada 20 minutos, más o menos, y una velocidad que todavía tiene que duplicarse. Lo dice Boston Dynamics, la fabricante, en diciembre de 2026.
 
-**Cuenta nuestra:** si Atlas mantuviera ese ritmo en un turno de 8 horas, serían unas 24 ayudas. Es solo para dar una idea del tamaño, no es una medición.
+**Cálculo nuestro:** si Atlas mantuviera ese ritmo durante un turno de 8 horas, necesitaría ayuda unas 24 veces. Es una estimación para dar una idea de la frecuencia, no una medición.
 
 ## Qué está marcado
 
@@ -61,9 +61,9 @@ La división por lugar es una lectura nuestra.
 | Optimus, de Tesla | Fábrica (prometido) | La producción empezó en octubre de 2026. Musk prevé que sea útil y se fabrique en grandes cantidades hacia fines de 2027 | Elon Musk, a los accionistas | diciembre de 2026 · [Not a Tesla App](https://notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more) |
 | NEO, de 1X | Casa (preventa) | US$ 20 mil. No encontramos ninguna entrega confirmada a un consumidor hasta el 22 de diciembre | la empresa, sobre el precio | visto el 28 de diciembre de 2026 · [1X](https://www.1x.tech/discover/neo-home-robot) |
 | U1, de UBTECH | Casa (compañía) | Piel de silicona, para conversar, no para limpiar. 119.800 yuanes solo de la cintura para arriba. 13.361 pedidos | la empresa; la prensa confirma que empezaron las entregas | septiembre de 2026 · [Pandaily](https://pandaily.com/ubtech-uworld-u1-mass-deliveries-consumer-humanoid) |
-| Tiangong Ultra | Show (carrera) | 100 metros en 8,64 s. El récord humano es de 9,58 s | Reuters, en la competencia | 26 de agosto de 2026 · [Reuters, en The Star](https://www.thestar.com.my/tech/tech-news/2026/08/26/robot-olympics-ends-with-humanoid039s-864-second-100m-nearly-a-second-faster-than-bolt) |
-| T800, de EngineAI | Show (pelea) | Lanzado para industria y servicios, desde 180 mil yuanes. Se hizo famoso en una liga de peleas con 32 equipos | la empresa; la prensa vio la pelea | diciembre de 2025 y julio de 2026 · [Global Times](https://www.globaltimes.cn/page/202512/1349581.shtml) y [Futurism](https://futurism.com/robots-and-machines/humanoid-robot-cage-match-head) |
-| H2-X, de Unitree | Show (video) | Patea la puerta de un auto y salta desde una plataforma de 4 metros. Las escenas de rescate son actuadas | la empresa, que dice no haber acelerado el video | 21 de octubre de 2026 · [Humanoids Daily](https://www.humanoidsdaily.com/news/unitree-h2-x-kung-fu-guardian-video) |
+| Tiangong Ultra | Espectáculo (carrera) | 100 metros en 8,64 s. El récord humano es de 9,58 s | Reuters, en la competencia | 26 de agosto de 2026 · [Reuters, en The Star](https://www.thestar.com.my/tech/tech-news/2026/08/26/robot-olympics-ends-with-humanoid039s-864-second-100m-nearly-a-second-faster-than-bolt) |
+| T800, de EngineAI | Espectáculo (pelea) | Lanzado para industria y servicios, desde 180 mil yuanes. Se hizo famoso en una liga de peleas con 32 equipos | la empresa; la prensa vio la pelea | diciembre de 2025 y julio de 2026 · [Global Times](https://www.globaltimes.cn/page/202512/1349581.shtml) y [Futurism](https://futurism.com/robots-and-machines/humanoid-robot-cage-match-head) |
+| H2-X, de Unitree | Espectáculo (video) | Patea la puerta de un auto y salta desde una plataforma de 4 metros. Las escenas de rescate son actuadas | la empresa, que dice no haber acelerado el video | 21 de octubre de 2026 · [Humanoids Daily](https://www.humanoidsdaily.com/news/unitree-h2-x-kung-fu-guardian-video) |
 | Gabi | Templo, en Seúl | Se hizo monje en una ceremonia budista. Una de sus cinco reglas: no cargar demasiado la batería | la orden budista Jogye | 6 de mayo de 2026 · [VnExpress](https://e.vnexpress.net/news/tech/tech-news/world-s-first-robot-monk-ordained-at-south-korean-temple-5071825.html) |
 | Buddharoid | Templo, en Japón | Responde dudas basándose en textos budistas. La universidad dice que podrá ayudar o incluso reemplazar parte de los rituales | la Universidad de Kioto | febrero de 2026 · [The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/02/26/university-unveils-ai-powered-buddhist-monk-robot) |
 
